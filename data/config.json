@@ -1,0 +1,35 @@
+{
+    "token": "OTc0MzQ2NTE5MjE2MDI1NjMw.Gv0WVt.Pyjn5pYosycOw_uCyMUbwgV0TgdDWhafc4iDmE",
+    "prefix": ".",
+    "embeds": {
+        "serverinfo": {
+            "title": "📰・$servername | Info",
+            "color": "BLUE",
+            "footer": "Server Info"
+        },
+        "tickets": {
+            "color": "BLUE"
+        },
+        "roles": {
+            "color": "BLUE"
+        },
+        "giveaway": {
+            "emote": "🎈",
+            "color": "BLUE"
+        },
+        "help": {
+            "color": "BLUE"
+        },
+        "embed": {
+            "color": "BLUE"
+        },
+        "mod": {
+            "muteColor": "BLUE",
+            "notMuteColor": "BLUE",
+            "avert": "BLUE",
+            "avertList": "BLUE",
+            "avertClear": "BLUE"
+        }
+    },
+    "guildId": "1039572803004940308"
+}

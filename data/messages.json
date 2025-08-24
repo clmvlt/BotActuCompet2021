@@ -1,0 +1,61 @@
+{
+    "PermissionsInsufisantes": "Vous n'avez pas les permissions pour faire ceci.",
+    "Erreur": "Une erreur s'est produite.",
+    "Fait": "C'est fait!",
+    "ChannelIntrouvable": "Je ne trouve pas le salon.",
+    "CategorieIntrouvable": "Je ne trouve pas cette catégorie.",
+    "UtilisateurIntrouvable": "Je ne trouve pas cet utilisateur.",
+    "RoleIntrouvable": "Je ne trouve pas ce rôle.",
+    "tickets": {
+        "ListSousTypes": "Liste des commandes disponibles : `$list`\n`Ex: $prefixticket send_message`.",
+        "EnvoieNouveauContenu": "Envoyez le nouveau contenu pour le message : (240s maximum)",
+        "MessageTicketModifie": "Le message du ticket a été modifié. `$prefixticket send_message` pour envoyer le nouveau message.",
+        "SubjectsTicketModifie": "Les sujets du ticket ont été modifié. `$prefixticket send_message` pour envoyer le nouveau message.",
+        "MentionnezLeSalon": "Mentionnez le salon dans le quel se trouve le message pour créer un ticket. (240s maximum)",
+        "ChannelTicketModifie": "Le salon a été modifié pour <#$salon>. `$prefixticket send_message` pour envoyer le message dans le nouveau salon.",
+        "MentionnezLaCategorie": "Entrez l'id de la categorie dans laquelle s'enverra les tickets. (240s maximum)",
+        "CategorieTicketModifie": "La categorie a été modifié pour `$category.`",
+        "SujetIncorrecte": "Le sujet est incorrecte. `$prefixticket subject [sujet]`.",
+        "DejaClaim": "Le ticket est déjà claim.",
+        "UtilisateurAjoute": "$user a été ajouté au ticket.",
+        "UtilisateurRetire": "$user a été retiré du ticket.",
+        "EnvoieSubjectAdd": "Entrez le nom du sujet à ajouter.",
+        "EnvoieSubjectRemove": "Entrez le nom du sujet à retirer.",
+        "AddReact": "Ajoutez la réaction pour du sujet sur ce message."
+    },
+    "roles": {
+        "ListSousTypes": "Liste des commandes disponibles : `$list`\n`Ex: $prefixrolemenu CHANGE_CHANNEL`.",
+        "MentionnezLeSalon": "Mentionnez le salon dans le quel se trouve le message pour choisir un role. (240s maximum)",
+        "ChannelRolesModifie": "Le salon a été modifié pour <#$salon>.",
+        "MentionezLeRoleAdd": "Mentionnez le rôle à ajouter au rôle menu. (Ou entrez son id.)",
+        "MentionezLeRoleRemove": "Mentionnez le rôle à retirer du rôle menu. (Ou entrez son id.)",
+        "AjoutezEmote": "Ajoutez l'émoji sur ce message.",
+        "RoleAjouter": "Le rôle a été ajouté.",
+        "RoleRetire": "Le rôle a été retiré.",
+        "InvalidEmote": "Je ne trouve pas cet émoji.",
+        "RoleDejaPresent": "Ce rôle est déjà présent dans le rôle menu.",
+        "RoleNonPresent": "Ce rôle n'est pas présent dans le rôle menu.",
+        "EmoteDejaPresent": "Cet émoji est déjà présent dans le rôle menu."
+    },
+    "giveaway": {
+        "ListSousTypes": "Liste des commandes disponibles : `$list`\n`Ex: $prefixgiveaway`.",
+        "GAIntrouvable": "Je ne trouve pas ce giveaway."
+    },
+    "mod": {
+        "UserKicked": "L'utilisateur a été kick.",
+        "UserBanned": "L'utilisateur a été banni.",
+        "UserNonBan": "Cet utilisateur n'est pas banni.",
+        "PeuxPasAgir": "Je ne pas agir sur cet utilisateur.",
+        "UserUnbanned": "Utilisateur débanni.",
+        "DejaMute": "Utilisateur déjà muet.",
+        "UserMuted": "L'utilisateur a été mute.",
+        "UserUnMuted": "L'utilisateur a été unmute.",
+        "InvalidTime": "La durée n'est pas spécifiée.",
+        "UserNotMute": "L'utilisateur n'est pas mute.",
+        "Avert": "L'utilisateur a été averti.",
+        "AvertClear": "Les avertissements ont été retirés."
+    },
+    "SalonLock": "Le salon est fermé 🔒",
+    "SalonUnlock": "Le salon est ouvert 🔓",
+    "Expire": "Expiré."
+}
